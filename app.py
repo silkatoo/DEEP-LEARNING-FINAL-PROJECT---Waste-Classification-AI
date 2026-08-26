@@ -96,9 +96,9 @@ with tab2:
     **Model:** MobileNetV2 (pre-trained on ImageNet, fine-tuned on TrashNet dataset)
 
     **Team Members:**
-    - [Name 1] - [Student ID]
-    - [Name 2] - [Student ID]
-    - [Name 3] - [Student ID]
+    - [ABDALLA ABDELRAHMAN ABBAKER TERAB] - [202501010450]
+    - [ALAM ALDIN OMER ADAM ABUZAMIM ] - [20240810006]
+    - [MOHAMED DEYAELDIN MUSTAFA  ] - [202505010510]
     """)
 
 st.markdown("---")
